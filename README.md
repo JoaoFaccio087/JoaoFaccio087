@@ -7,7 +7,7 @@
 ## Sobre mim
 
 - Estudante de Engenharia de Software
-- Product Owner na TBDC Agro Software
+- Product Owner na TBDC by TOTVS
 - Cuiabá - MT, Brasil
 
 <br/>
